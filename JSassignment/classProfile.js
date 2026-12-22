@@ -1,13 +1,13 @@
 // Class information
 const className = "Wf-2610-G7";
 const teacherName = "Fatema rahimi";
-const numberOfStudents = 75;
+let numberOfStudents = 75;
 
 // Cities students come from
 const cities = ["Kabul", "Herat", "Mazar"];
 
 // Online class
-const isOnline = true;
+let isOnline = true;
 
 // Display class profile
 console.log(`
